@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Task Manager</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .task { border: 1px solid #ddd; padding: 10px; margin: 10px 0; }
+        .completed { background-color: #d4edda; }
+    </style>
+</head>
+<body>
+    <h1>Personal Task Manager</h1>
+    
+    <form id="taskForm">
+        <input type="text" id="title" placeholder="Task title" required>
+        <textarea id="description" placeholder="Task description"></textarea>
+        <button type="submit">Add Task</button>
+    </form>
+    
+    <div id="tasks"></div>
+    
+    <script src="/static/app.js"></script>
+</body>
+</html>
